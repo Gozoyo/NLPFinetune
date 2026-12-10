@@ -1,0 +1,30 @@
+{
+  "source": "EleutherAI/hendrycks_math",
+  "split": "train",
+  "original_sha256": "b9cde6b09842a51796bec3d09328ab9b2f5799ae017a2ac0afb98f748fa71578",
+  "candidate_sha256": "b5d0e9d96478d1a442955c4a77291bdbb1d55d30e98fc5674a2835e905637e68",
+  "holdout_sha256": "6c1713dc8ecf311bbffe10629c0ea70dcd237b1c6cb794cde02ac0fc297a04d1",
+  "benchmark_exclusion_sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+  "similarity_metric": "RapidFuzz ratio",
+  "threshold": 85,
+  "removed_ids": [
+    "hendrycks_math:precalculus:train:105:8044782266b5",
+    "hendrycks_math:precalculus:train:265:f1ec2516492e",
+    "hendrycks_math:precalculus:train:409:a79763baece6",
+    "hendrycks_math:algebra:train:1256:3b0fcb013cb3",
+    "hendrycks_math:geometry:train:40:728efa849129",
+    "hendrycks_math:precalculus:train:687:0a2172b41316",
+    "hendrycks_math:algebra:train:1039:8e491cfcc336"
+  ],
+  "replacement_ids": [
+    "hendrycks_math:precalculus:train:478:2190f1c54469",
+    "hendrycks_math:precalculus:train:737:1f0a2256011a",
+    "hendrycks_math:precalculus:train:127:dad27edf2e07",
+    "hendrycks_math:algebra:train:927:74ce7429a477",
+    "hendrycks_math:geometry:train:518:11d073ec07f7",
+    "hendrycks_math:precalculus:train:701:0e7fc5811476",
+    "hendrycks_math:algebra:train:825:78cf6da1b982"
+  ],
+  "output_rows": 800,
+  "output_sha256": "9629b98237163a09c082ae17e1d9886a0a8d705c659ec361ab0a311d518b708d"
+}
