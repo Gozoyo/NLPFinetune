@@ -6,4 +6,16 @@ M8 tests whether M7's public benchmark gains survive removal of high-similarity 
 
 `src/run_m8_filtered.py` verifies the frozen data hash before any Tinker call. Its training schedule and held-out math comparison match M7. M8 uses a separate checkpoint and work directory. The original M7 submission remains unchanged until M8 is fully evaluated on all three tasks and reviewed.
 
-Results: pending.
+## Results (December 10, 2026)
+
+The 15-step run completed from M3, and the frozen 100-question training-split math holdout scored 44/100, versus M3's 32/100 and M7's 41/100. The full public evaluation returned:
+
+| Checkpoint | IFEval | MATH-500 | MBPP |
+|---|---:|---:|---:|
+| M7 | 79.15% | 73.6% | 77.04% |
+| M8 | 80.17% | 73.8% | 76.26% |
+| M8 minus M7 | +1.02 pp | +0.2 pp | -0.78 pp |
+
+The M8 checkpoint is `tinker://b022cb8f-196c-5a34-bed4-11d72e8e8739:train:0/sampler_weights/M8_filtered_math_GRPO_replay-final`. Raw records are in `results/m8/`. The script's `decision: promote` checks improvement over **M3**, not M7; it is not a final-checkpoint selection. M7 remains the submitted checkpoint while M8 lowers MBPP.
+
+**Compliance caveat:** M8's preparation script consulted public MATH-500 prompts to exclude similar training questions. It did not train on benchmark examples, but this is benchmark-informed data selection. The course wording requires a conservative interpretation. The team should not submit M8 without instructor clarification; M8 is retained here as a transparent research ablation.

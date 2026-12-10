@@ -17,6 +17,8 @@ An independent comparison of the 800 frozen Hendrycks `train` candidates against
 
 The course prohibits training on MATH-500 examples and checks overlap. A conservative next experiment would exclude the similar Hendrycks variants, retrain from M3, and evaluate the new checkpoint; alternatively, ask the instructor whether different numerical instances from the official training split are acceptable. **Do not claim that all possible contamination has been ruled out.**
 
+The M8 ablation implemented that exclusion and scored 80.17% / 73.8% / 76.26%. It selected replacements after comparing training prompts with public MATH-500 prompts. Even though no benchmark example was placed in training, this is benchmark-informed data selection and may conflict with the announcement's stricter “never use ... examples in any way” wording. **Do not submit M8 without instructor clarification.** M8 also lowers MBPP versus M7. Its raw results and method are retained for transparency, not promoted in `submission.json`.
+
 ## Evaluation and interpretation limits
 
 `submission.json` came from `eval_safe.py`, which calls the instructor's `evaluation.eval_all.run_core` with matching model, renderer, generation settings, and scoring core. The wrapper pins dataset revisions, preserves IFEval JSONL types, and isolates MBPP code execution. It is **not** a direct run of the README's `python -m evaluation.eval_all` command. Rerun the instructor's original command before Gradescope submission and use its result if it differs.

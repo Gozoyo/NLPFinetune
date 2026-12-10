@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "completed_steps": 15,
+  "start_checkpoint": "tinker://46de8a3f-f928-5876-9ce6-3a6cf82603e3:train:0/sampler_weights/M3_openmath2_quality-final",
+  "checkpoint_path": "tinker://b022cb8f-196c-5a34-bed4-11d72e8e8739:train:0/sampler_weights/M8_filtered_math_GRPO_replay-final"
+}

@@ -1,0 +1,16 @@
+{
+  "checkpoint_path": "tinker://b022cb8f-196c-5a34-bed4-11d72e8e8739:train:0/sampler_weights/M8_filtered_math_GRPO_replay-final",
+  "m3_holdout_correct": 32,
+  "holdout_correct": 44,
+  "m3_scores": {
+    "ifeval": 0.7815562706950892,
+    "math500": 0.698,
+    "mbpp": 0.7587548638132295
+  },
+  "m7_scores": {
+    "ifeval": 0.801664583305629,
+    "math500": 0.738,
+    "mbpp": 0.7626459143968871
+  },
+  "decision": "promote"
+}
