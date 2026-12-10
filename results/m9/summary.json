@@ -1,0 +1,10 @@
+{
+  "checkpoint_path": "tinker://5a402fa8-fa2c-5a8d-83aa-ded4e39f1a77:train:0/sampler_weights/M9_M8_multitask_replay-final",
+  "holdout_correct": 43,
+  "scores": {
+    "ifeval": 0.7780965615677513,
+    "math500": 0.75,
+    "mbpp": 0.7587548638132295
+  },
+  "beats_m7_all_three": false
+}

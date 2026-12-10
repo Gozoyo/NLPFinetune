@@ -19,6 +19,8 @@ The course prohibits training on MATH-500 examples and checks overlap. A conserv
 
 The M8 ablation implemented that exclusion and scored 80.17% / 73.8% / 76.26%. It selected replacements after comparing training prompts with public MATH-500 prompts. Even though no benchmark example was placed in training, this is benchmark-informed data selection and may conflict with the announcement's stricter “never use ... examples in any way” wording. **Do not submit M8 without instructor clarification.** M8 also lowers MBPP versus M7. Its raw results and method are retained for transparency, not promoted in `submission.json`.
 
+M9 continued M8 for two small SFT replay steps using only the frozen M3 training pools. It scored 77.81% / 75.0% / 75.88%; the math gain came with lower instruction and code scores. M9 inherits M8's data-selection caveat and is also excluded from `submission.json`.
+
 ## Evaluation and interpretation limits
 
 `submission.json` came from `eval_safe.py`, which calls the instructor's `evaluation.eval_all.run_core` with matching model, renderer, generation settings, and scoring core. The wrapper pins dataset revisions, preserves IFEval JSONL types, and isolates MBPP code execution. It is **not** a direct run of the README's `python -m evaluation.eval_all` command. Rerun the instructor's original command before Gradescope submission and use its result if it differs.
