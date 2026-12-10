@@ -22,5 +22,6 @@ The M7 checkpoint is `tinker://14f44525-5bd5-5c9b-8e8c-9084393a759e:train:0/samp
 - `M9_REPLAY_EXPERIMENT.md`: two-step multi-task replay ablation from M8. M9 is not the submitted checkpoint.
 - `src/`: browsable central scripts, including the RL-only ablation.
 - `results/`: training and screening records.
+- `results/m7_official_attempt/`: incomplete direct evaluator output and log, retained as a diagnostic. Use the root `submission.json` for the complete three-task result.
 
 **Read `AUDIT.md` before submitting to Gradescope.** The team must write its own PDF report and disclose AI use.
