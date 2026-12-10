@@ -1,0 +1,16 @@
+{
+  "checkpoint_path": "tinker://de044140-b568-5367-b32f-c65df5b6dd70:train:0/sampler_weights/M7_ABLATION_RL_ONLY-final",
+  "m3_holdout_correct": 32,
+  "holdout_correct": 44,
+  "m3_scores": {
+    "ifeval": 0.7815562706950892,
+    "math500": 0.698,
+    "mbpp": 0.7587548638132295
+  },
+  "m7_scores": {
+    "ifeval": 0.7841665669312979,
+    "math500": 0.712,
+    "mbpp": 0.7626459143968871
+  },
+  "decision": "promote"
+}

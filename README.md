@@ -17,6 +17,7 @@ The M7 checkpoint is `tinker://14f44525-5bd5-5c9b-8e8c-9084393a759e:train:0/samp
 - `CS375_final_code.zip`: frozen training code, data, dependencies, and evaluation records; see its `REPRODUCE_M7.md`.
 - `submission.json`: complete M7 public evaluation; `submission_M3.json`: baseline comparison.
 - `M7_EXPERIMENT.md`: method and run record; `AUDIT.md`: requirement audit and open risks.
+- `ABLATION.md`: measured RL-only versus RL-with-replay comparison.
 - `src/`: browsable central scripts, including the RL-only ablation.
 - `results/`: training and screening records.
 

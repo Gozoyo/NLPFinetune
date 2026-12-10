@@ -1,0 +1,15 @@
+{"step": 1, "reward": 0.625, "active_groups": 2, "rl_datums": 8, "replay_ids": []}
+{"step": 2, "reward": 0.375, "active_groups": 5, "rl_datums": 20, "replay_ids": []}
+{"step": 3, "reward": 0.75, "active_groups": 5, "rl_datums": 20, "replay_ids": []}
+{"step": 4, "reward": 0.6875, "active_groups": 6, "rl_datums": 24, "replay_ids": []}
+{"step": 5, "reward": 0.5, "active_groups": 3, "rl_datums": 12, "replay_ids": []}
+{"step": 6, "reward": 0.5625, "active_groups": 6, "rl_datums": 24, "replay_ids": []}
+{"step": 7, "reward": 0.5, "active_groups": 4, "rl_datums": 16, "replay_ids": []}
+{"step": 8, "reward": 0.71875, "active_groups": 3, "rl_datums": 12, "replay_ids": []}
+{"step": 9, "reward": 0.59375, "active_groups": 3, "rl_datums": 12, "replay_ids": []}
+{"step": 10, "reward": 0.375, "active_groups": 4, "rl_datums": 16, "replay_ids": []}
+{"step": 11, "reward": 0.375, "active_groups": 3, "rl_datums": 12, "replay_ids": []}
+{"step": 12, "reward": 0.53125, "active_groups": 2, "rl_datums": 8, "replay_ids": []}
+{"step": 13, "reward": 0.625, "active_groups": 3, "rl_datums": 12, "replay_ids": []}
+{"step": 14, "reward": 0.65625, "active_groups": 6, "rl_datums": 24, "replay_ids": []}
+{"step": 15, "reward": 0.65625, "active_groups": 3, "rl_datums": 12, "replay_ids": []}
